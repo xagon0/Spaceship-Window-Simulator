@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768">
+  <defs>
+    <radialGradient id="nebula1" cx="30%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#1a0a2e" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#0d0618" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula2" cx="70%" cy="60%" r="45%">
+      <stop offset="0%" stop-color="#0a1a2e" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#060d18" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#050510"/>
+
+  <!-- Nebula clouds -->
+  <ellipse cx="300" cy="300" rx="400" ry="300" fill="url(#nebula1)"/>
+  <ellipse cx="700" cy="500" rx="350" ry="250" fill="url(#nebula2)"/>
+
+  <!-- Stars - various sizes and brightness -->
+  <g fill="#fff" filter="url(#glow)">
+    <!-- Bright stars -->
+    <circle cx="120" cy="80" r="2.5"/>
+    <circle cx="450" cy="150" r="3"/>
+    <circle cx="780" cy="120" r="2.5"/>
+    <circle cx="920" cy="280" r="2"/>
+    <circle cx="200" cy="400" r="2.5"/>
+    <circle cx="600" cy="380" r="3"/>
+    <circle cx="850" cy="450" r="2"/>
+    <circle cx="100" cy="600" r="2.5"/>
+    <circle cx="500" cy="650" r="2"/>
+    <circle cx="750" cy="700" r="2.5"/>
+  </g>
+
+  <g fill="#aaccff">
+    <!-- Blue-tinted stars -->
+    <circle cx="80" cy="200" r="1.5"/>
+    <circle cx="300" cy="100" r="1.5"/>
+    <circle cx="550" cy="250" r="1.5"/>
+    <circle cx="700" cy="300" r="1.5"/>
+    <circle cx="950" cy="150" r="1.5"/>
+    <circle cx="150" cy="500" r="1.5"/>
+    <circle cx="400" cy="550" r="1.5"/>
+    <circle cx="650" cy="600" r="1.5"/>
+    <circle cx="900" cy="650" r="1.5"/>
+  </g>
+
+  <g fill="#fff" opacity="0.7">
+    <!-- Medium stars -->
+    <circle cx="50" cy="50" r="1"/>
+    <circle cx="180" cy="150" r="1"/>
+    <circle cx="350" cy="200" r="1"/>
+    <circle cx="500" cy="80" r="1"/>
+    <circle cx="620" cy="180" r="1"/>
+    <circle cx="800" cy="220" r="1"/>
+    <circle cx="950" cy="380" r="1"/>
+    <circle cx="70" cy="350" r="1"/>
+    <circle cx="250" cy="300" r="1"/>
+    <circle cx="380" cy="450" r="1"/>
+    <circle cx="520" cy="500" r="1"/>
+    <circle cx="680" cy="480" r="1"/>
+    <circle cx="820" cy="550" r="1"/>
+    <circle cx="980" cy="500" r="1"/>
+    <circle cx="30" cy="700" r="1"/>
+    <circle cx="180" cy="650" r="1"/>
+    <circle cx="320" cy="720" r="1"/>
+    <circle cx="470" cy="750" r="1"/>
+    <circle cx="600" cy="700" r="1"/>
+    <circle cx="850" cy="750" r="1"/>
+    <circle cx="1000" cy="720" r="1"/>
+  </g>
+
+  <g fill="#fff" opacity="0.4">
+    <!-- Dim stars (many small ones) -->
+    <circle cx="25" cy="120" r="0.5"/>
+    <circle cx="90" cy="280" r="0.5"/>
+    <circle cx="140" cy="50" r="0.5"/>
+    <circle cx="210" cy="220" r="0.5"/>
+    <circle cx="280" cy="380" r="0.5"/>
+    <circle cx="330" cy="520" r="0.5"/>
+    <circle cx="390" cy="120" r="0.5"/>
+    <circle cx="440" cy="350" r="0.5"/>
+    <circle cx="480" cy="420" r="0.5"/>
+    <circle cx="540" cy="580" r="0.5"/>
+    <circle cx="590" cy="50" r="0.5"/>
+    <circle cx="640" cy="250" r="0.5"/>
+    <circle cx="710" cy="420" r="0.5"/>
+    <circle cx="760" cy="550" r="0.5"/>
+    <circle cx="830" cy="80" r="0.5"/>
+    <circle cx="880" cy="350" r="0.5"/>
+    <circle cx="940" cy="580" r="0.5"/>
+    <circle cx="990" cy="250" r="0.5"/>
+    <circle cx="60" cy="450" r="0.5"/>
+    <circle cx="130" cy="580" r="0.5"/>
+    <circle cx="220" cy="680" r="0.5"/>
+    <circle cx="360" cy="650" r="0.5"/>
+    <circle cx="430" cy="700" r="0.5"/>
+    <circle cx="560" cy="320" r="0.5"/>
+    <circle cx="670" cy="150" r="0.5"/>
+    <circle cx="730" cy="650" r="0.5"/>
+    <circle cx="810" cy="180" r="0.5"/>
+    <circle cx="900" cy="720" r="0.5"/>
+    <circle cx="970" cy="50" r="0.5"/>
+  </g>
+
+  <!-- A couple prominent stars with spikes -->
+  <g fill="#fff" filter="url(#glow)">
+    <polygon points="512,300 514,310 524,312 514,314 512,324 510,314 500,312 510,310" opacity="0.9"/>
+    <polygon points="200,180 201,186 207,187 201,188 200,194 199,188 193,187 199,186" opacity="0.8"/>
+  </g>
+</svg>

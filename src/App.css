@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #121212;
+  color: #e0e0e0;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+
+.app-header {
+  padding: 12px 20px;
+  background: #1a1a1a;
+  border-bottom: 1px solid #333;
+  flex-shrink: 0;
+}
+
+.app-header h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #fff;
+}
+
+.app-header p {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.split-view {
+  display: flex;
+  flex: 1;
+  gap: 2px;
+  background: #333;
+}
+
+.view-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #1a1a1a;
+}
+
+.panel-header {
+  padding: 8px 16px;
+  background: #252525;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #aaa;
+  border-bottom: 1px solid #333;
+}
+
+.canvas-container {
+  flex: 1;
+  position: relative;
+}
+
+.canvas-container canvas {
+  display: block;
+}
+
+.app-footer {
+  background: #1a1a1a;
+  border-top: 1px solid #333;
+  padding: 12px 20px;
+  flex-shrink: 0;
+}
+
+.info-panel h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.info-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.info-item .label {
+  color: #888;
+}
+
+.info-item .value {
+  color: #00ff88;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-weight: 500;
+}
+
